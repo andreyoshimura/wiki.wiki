@@ -1,35 +1,35 @@
 # Welcome to the wiki Security ! 
 
 ## 1. Password leak check:
-https://haveibeenpwned.com/
+* https://haveibeenpwned.com/
 
 ## 2. Sandbox:
-https://any.run/
-https://www.hybrid-analysis.com/
+* https://any.run/
+* https://www.hybrid-analysis.com/
 
 ## 3. Report site:
-https://submit.symantec.com/antifraud/phish.cgi
-https://phishing.eset.com/en-us/report
-https://www.phishtank.com/
-https://safebrowsing.google.com/safebrowsing/report_phish/
-https://report.netcraft.com/report
-https://urlhaus.abuse.ch/browse/
-https://abuse.ch/
+* https://submit.symantec.com/antifraud/phish.cgi
+* https://phishing.eset.com/en-us/report
+* https://www.phishtank.com/
+* https://safebrowsing.google.com/safebrowsing/report_phish/
+* https://report.netcraft.com/report
+* https://urlhaus.abuse.ch/browse/
+* https://abuse.ch/
 
 
 ## 4. OSINT
-https://osintframework.com/
-https://urlscan.io/
-https://www.shodan.io/
-https://search.censys.io/
-https://www.greynoise.io/
+* https://osintframework.com/
+* https://urlscan.io/
+* https://www.shodan.io/
+* https://search.censys.io/
+* https://www.greynoise.io/
 
 ## 5. Investigate
-https://www.bitcoinwhoswho.com/
-http://www.cachedpages.com/
+* https://www.bitcoinwhoswho.com/
+* http://www.cachedpages.com/
 
 ## 6. Scan
-https://sitecheck.sucuri.net/
-https://www.yougetsignal.com/tools/open-ports/
+* https://sitecheck.sucuri.net/
+* https://www.yougetsignal.com/tools/open-ports/
 
 https://cyberseguranca.com.br/blog/como-reportar-sites-maliciosos
