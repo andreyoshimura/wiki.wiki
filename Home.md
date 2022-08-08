@@ -27,6 +27,7 @@
 ## 5. Investigate
 * https://www.bitcoinwhoswho.com/
 * http://www.cachedpages.com/
+* http://robertocoval.blogspot.com/2014/07/log-de-eventos-de-seguranca-do-windows.html
 
 ## 6. Scan
 * https://sitecheck.sucuri.net/
