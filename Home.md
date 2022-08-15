@@ -29,6 +29,7 @@ Open source intelligence (OSINT) is the act of gathering and analyzing publicly 
 * https://www.shodan.io/
 * https://search.censys.io/
 * https://www.greynoise.io/
+* https://www.exploit-db.com/google-hacking-database/
 
 ## 5. Investigate
 * https://www.bitcoinwhoswho.com/
