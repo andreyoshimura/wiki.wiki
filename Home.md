@@ -21,6 +21,8 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 
 
 ## 4. OSINT
+Open source intelligence (OSINT) is the act of gathering and analyzing publicly available data for intelligence purposes
+
 * https://osintframework.com/
 * https://urlscan.io/
 * https://www.shodan.io/
