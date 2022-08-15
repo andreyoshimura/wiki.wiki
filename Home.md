@@ -6,6 +6,7 @@
 ## 2. Sandbox:
 * https://any.run/
 * https://www.hybrid-analysis.com/
+* https://www.joesandbox.com/
 
 ## 3. Report site:
 * https://submit.symantec.com/antifraud/phish.cgi
