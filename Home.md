@@ -35,6 +35,7 @@ Open source intelligence (OSINT) is the act of gathering and analyzing publicly 
 ## 5. Investigate
 * https://www.bitcoinwhoswho.com/
 * http://www.cachedpages.com/
+* https://cachedview.com/
 * https://www.virustotal.com/
 * https://www.winitor.com/ (Malware Analysis Tools)
 * http://robertocoval.blogspot.com/2014/07/log-de-eventos-de-seguranca-do-windows.html
