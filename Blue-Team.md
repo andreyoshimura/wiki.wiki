@@ -20,6 +20,7 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 * https://www.virustotal.com/
 * https://www.winitor.com/ (Malware Analysis Tools)
 * http://robertocoval.blogspot.com/2014/07/log-de-eventos-de-seguranca-do-windows.html
+* https://haveibeenpwned.com/
 
 
 https://comunidadecloudhero.com.br/minha-conta-do-ad-esta-bloqueando-toda-hora/
