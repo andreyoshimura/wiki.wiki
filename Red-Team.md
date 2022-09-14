@@ -19,6 +19,19 @@ Open source intelligence (OSINT) is the act of gathering and analyzing publicly 
 ## 3. Scan
 * https://sitecheck.sucuri.net/
 * https://www.yougetsignal.com/tools/open-ports/
+* https://pentest-tools.com/website-vulnerability-scanning/website-scanner
+* https://www.ssllabs.com/ssltest/
+* https://hostedscan.com/
+* https://www.intruder.io/
+* https://quttera.com/
+* https://probely.com/
+* https://detectify.com/
+* https://termshub.io/cookie-scanner
+* https://observatory.mozilla.org/
+* https://www.siteguarding.com/en
+* https://webscan.upguard.com/
+* https://www.immuniweb.com/websec/
+* https://geekflare.com/open-source-web-security-scanner/
 
 https://cyberseguranca.com.br/blog/como-reportar-sites-maliciosos
 
