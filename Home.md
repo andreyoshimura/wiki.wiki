@@ -4,4 +4,7 @@
 
 https://cyberseguranca.com.br/blog/como-reportar-sites-maliciosos
 
-1. [Blue-Team](https://github.com/andreyoshimura/wiki/wiki/Blue-Team)
+***
+
+1. [Blue Team](https://github.com/andreyoshimura/wiki/wiki/Blue-Team)
+2. [Red Team](https://github.com/andreyoshimura/wiki/wiki/Red-Team)
