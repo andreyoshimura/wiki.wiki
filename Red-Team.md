@@ -33,6 +33,9 @@ Open source intelligence (OSINT) is the act of gathering and analyzing publicly 
 * https://www.immuniweb.com/websec/
 * https://geekflare.com/open-source-web-security-scanner/
 
+## 4. Tools
+*www.httrack.com (Website Clone)
+
 https://cyberseguranca.com.br/blog/como-reportar-sites-maliciosos
 
 ## 4. Password Generate
