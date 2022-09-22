@@ -30,6 +30,8 @@ https://www.scamadviser.com/
 * https://haveibeenpwned.com/
 * https://start.me/p/OmOrJb/threat-hunting
 * https://opentip.kaspersky.com/ [Scan File or Link]
+* https://securitytrails.com/
+* https://www.threatminer.org/
 
 ## 5.Free tools
 https://support.kaspersky.com/utility
