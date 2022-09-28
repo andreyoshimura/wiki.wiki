@@ -9,6 +9,6 @@ Get-ADUser -Properties * -Filter * | ?{$_.LastLogonDate -lt (Get-Date).adddays(-
 
 __Fonte:https://learn.microsoft.com/pt-br/training/modules/secure-windows-server-user-accounts/6-locate-problematic-accounts
 
-Usuarios inativos a mais de 12 semanas
+* Usuarios inativos a mais de 12 semanas
 
 `dsquery user -inactive 12 -limit 0 >>C:\temp\userinativo.txt`
