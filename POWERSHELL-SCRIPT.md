@@ -14,6 +14,7 @@ __Fonte:https://learn.microsoft.com/pt-br/training/modules/secure-windows-server
 `dsquery user -inactive 12 -limit 0 >>C:\temp\userinativo.txt`
 
 * Forçar a troca de senha em massa
+
 `Import-Module ActiveDirectory
 Import-Csv "C:\temp\forcar.csv" | ForEach-Object {$samAccountName =$_."samAccountName"
 Get-ADUser -Identity $samAccountName |
