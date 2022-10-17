@@ -20,3 +20,7 @@ Import-Csv "C:\temp\forcar.csv" | ForEach-Object {$samAccountName =$_."samAccoun
 Get-ADUser -Identity $samAccountName |
 Set-ADUser -ChangePasswordAtLogon:$true
 }`
+
+Lista members de um grupo
+`Get-ADGroupMember -identity “NameGroup”`
+
