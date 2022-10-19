@@ -26,3 +26,10 @@ Set-ADUser -ChangePasswordAtLogon:$true
 
 * Desabilitar usuário no AD
 `Disable-ADAccount -Identity "P517057D1"`
+
+* Desabilitar usuarios em massa
+`Import-Module ActiveDirectory
+Import-Csv "C:\temp\desabilitar.csv" | ForEach-Object {$samAccountName =$_."samAccountName"
+Get-ADUser -Identity $samAccountName |
+Set-ADUser -Enable:$False
+}`
