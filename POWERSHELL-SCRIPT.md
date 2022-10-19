@@ -24,3 +24,5 @@ Set-ADUser -ChangePasswordAtLogon:$true
 * Lista members de um grupo
 `Get-ADGroupMember -identity “NameGroup”`
 
+* Desabilitar usuário no AD
+`Disable-ADAccount -Identity "P517057D1"`
