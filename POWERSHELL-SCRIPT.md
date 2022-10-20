@@ -16,6 +16,8 @@ __Fonte:https://learn.microsoft.com/pt-br/training/modules/secure-windows-server
 * Forçar a troca de senha em massa
 
 `Import-Module ActiveDirectory
+
+Fonte:https://dicasdeinfra.com.br/como-encontrar-computadores-e-usuarios-inativos-no-ad-com-powershell/
 Import-Csv "C:\temp\forcar.csv" | ForEach-Object {$samAccountName =$_."samAccountName"
 Get-ADUser -Identity $samAccountName |
 Set-ADUser -ChangePasswordAtLogon:$true
