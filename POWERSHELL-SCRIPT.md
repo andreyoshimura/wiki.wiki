@@ -33,3 +33,8 @@ Import-Csv "C:\temp\desabilitar.csv" | ForEach-Object {$samAccountName =$_."samA
 Get-ADUser -Identity $samAccountName |
 Set-ADUser -Enable:$False
 }`
+
+* Usuarios inativos mais de 30 dias
+
+`$LastLogonDate= (Get-Date).AddDays(-90)
+Get-ADuser -Properties LastLogonTimeStamp -Filter {LastLogonTimeStamp -lt $LastLogonDate -and enabled -eq $true }| Sort LastLogonTimeStamp| FT Name, @{N='lastlogontimestamp'; E={[DateTime]::FromFileTime($_.lastlogontimestamp)}} -AutoSize`
