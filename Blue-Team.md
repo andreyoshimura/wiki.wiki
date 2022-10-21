@@ -37,3 +37,4 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 ## 5.Free tools
 https://support.kaspersky.com/utility
 https://comunidadecloudhero.com.br/minha-conta-do-ad-esta-bloqueando-toda-hora/
+https://www.nomoreransom.org/en/index.html [RANSOMWARE DECRIPT]
