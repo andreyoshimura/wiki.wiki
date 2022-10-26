@@ -41,6 +41,6 @@ Set-ADUser -Enable:$False
 `$LastLogonDate= (Get-Date).AddDays(-90)
 Get-ADuser -Properties LastLogonTimeStamp -Filter {LastLogonTimeStamp -lt $LastLogonDate -and enabled -eq $true }| Sort LastLogonTimeStamp| FT Name, @{N='lastlogontimestamp'; E={[DateTime]::FromFileTime($_.lastlogontimestamp)}} -AutoSize`
 
-Enviar mensagem
+* Enviar mensagem
 
-`172.20.16.112`
+`msg /server:bprspseg01 f2498ss * "Favor troca a sua senha urgentemente"   `
