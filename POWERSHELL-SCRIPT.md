@@ -43,4 +43,4 @@ Get-ADuser -Properties LastLogonTimeStamp -Filter {LastLogonTimeStamp -lt $LastL
 
 * Enviar mensagem
 
-`msg /server:bprspseg01 f2498ss * "Favor troca a sua senha urgentemente"   `
+`msg /server:maquina usuario * "Favor troca a sua senha urgentemente"   `
