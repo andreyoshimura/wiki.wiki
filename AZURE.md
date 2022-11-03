@@ -1,7 +1,7 @@
 Azure 
 
-SSPR (self password)
+1. SSPR (self password)
 https://learn.microsoft.com/pt-br/azure/active-directory/authentication/concept-registration-mfa-sspr-combined
 
-Decodificador de token
+1. Decodificador de token
 https://jwt.ms/
