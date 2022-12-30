@@ -35,6 +35,7 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 * https://www.threatminer.org/
 * https://linktr.ee/ Credential Hacks
 * https://urlscan.io/search/#* [Like Shodan]
+* Malware Analysis Tools - [Pestudio](https://www.winitor.com/references) 
 ## 5.Free tools
 https://support.kaspersky.com/utility
 https://comunidadecloudhero.com.br/minha-conta-do-ad-esta-bloqueando-toda-hora/
