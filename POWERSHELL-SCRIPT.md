@@ -27,7 +27,7 @@ Set-ADUser -ChangePasswordAtLogon:$true
 `Get-ADGroupMember -identity “NameGroup”`
 
 * Desabilitar usuário no AD
-`Disable-ADAccount -Identity "P517057D1"`
+`Disable-ADAccount -Identity "AccountID"`
 
 * Desabilitar usuarios em massa
 `Import-Module ActiveDirectory
