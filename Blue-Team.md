@@ -6,6 +6,7 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 * https://opentip.kaspersky.com/
 * https://www.joesandbox.com/
 * https://sitecheck.sucuri.net/
+* https://otx.alienvault.com/submissions/list
 
 ## 2. Report site:
 * https://submit.symantec.com/antifraud/phish.cgi
