@@ -46,7 +46,7 @@ Get-ADuser -Properties LastLogonTimeStamp -Filter {LastLogonTimeStamp -lt $LastL
 `msg /server:maquina usuario * "Favor troca a sua senha urgentemente"   `
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/msg
 
-* Alterar tempo de expiração de senha
+* Alterar data da expiração de senha
 
 `@echo off
 Set /p username=Digite o nome:
