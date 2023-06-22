@@ -77,3 +77,7 @@ if ($User -ne $null) {
     Write-Host "Usuário não encontrado."
 }
 `
+
+* Listar a data da expiração da senha
+
+`Get-ADuser nomedousuario -Properties msDS-UserPasswordExpiryTimeComputed | select Name, {[datetime]::FromFileTime($_."msDS-UserPasswordExpiryTimeComputed")}`
