@@ -10,3 +10,7 @@ Mapeamento de tendencias
 * Logs FW
 * Mitre Att / DeTT&CT
 * Monitoramento de IoC
+
+## Metodo Avançado
+
+Engenharia reversa
