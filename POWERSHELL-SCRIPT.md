@@ -52,3 +52,20 @@ https://learn.microsoft.com/en-us/windows-server/administration/windows-commands
 Set /p username=Digite o nome:
 Set /p expiration_date=nova data:
 net user %username% /expires:%expiration_date%`
+
+* Alterar a data de expiração de senha powershell
+
+`$Username = Read-Host "Digite o nome de usuário"
+$ExpirationDate = Read-Host "Digite a nova data de expiração (MM/DD/AAAA)"
+
+$User = Get-ADUser -Identity $Username
+if ($User -ne $null) {
+    Set-ADUser -Identity $Username -PasswordNeverExpires $false
+    Set-ADUser -Identity $Username -PasswordExpired $true
+    Set-ADUser -Identity $Username -ChangePasswordAtLogon $true
+    Set-ADUser -Identity $Username -AccountExpirationDate (Get-Date $ExpirationDate -Format "MM/dd/yyyy")
+    Write-Host "Data de expiração da senha definida com sucesso."
+} else {
+    Write-Host "Usuário não encontrado."
+}
+`
