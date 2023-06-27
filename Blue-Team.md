@@ -25,8 +25,8 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 * OpenDNS
 * Alibaba
 * REDAMP
+* Trend Micro
 
-Trend Micro
 ## 3. Report Phishing
 * https://phishing.eset.com/en-us/report
 * https://www.phishtank.com/
