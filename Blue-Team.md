@@ -27,6 +27,7 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 * REDAMP
 * Trend Micro
 * https://bazaar.abuse.ch/upload/
+* https://www.scumware.org/add_url.php
 
 ## 3. Report Phishing
 * https://phishing.eset.com/en-us/report
