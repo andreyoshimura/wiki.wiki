@@ -1,1 +1,0 @@
-tcpdump -i eth0 -w namefile.pcap
