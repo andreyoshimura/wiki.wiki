@@ -6,8 +6,7 @@ Netcat
 Locate
 
 Versão Linux
-lsb_release -a
-cat /etc/redhat-release
+
 
 ## Comando editor vi
 Tecla Insert -> inserir escrita
@@ -17,3 +16,8 @@ Esc -> Sair
 
 ## Versao do sistema
 Version cat /etc/os-release
+lsb_release -a
+cat /etc/redhat-release
+
+## Erro durante o logon
+Ctrl+Alt+F5
