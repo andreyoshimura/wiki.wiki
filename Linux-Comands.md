@@ -14,3 +14,6 @@ Tecla Insert -> inserir escrita
 Esc -> Sair
 `:q` / `:q!` -> Sair
 `:w` -> salvar
+
+## Versao do sistema
+Version cat /etc/os-release
