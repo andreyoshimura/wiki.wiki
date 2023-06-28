@@ -4,6 +4,7 @@ Netcat
 
 ## Localizar Arquivos
 Locate
+Find
 
 ## Comando editor vi
 Tecla Insert -> inserir escrita
@@ -18,3 +19,6 @@ cat /etc/redhat-release
 
 ## Erro durante o logon
 Ctrl+Alt+F5
+
+## Manual
+man
