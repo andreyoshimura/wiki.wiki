@@ -1,1 +1,0 @@
-* Version cat /etc/os-release 
