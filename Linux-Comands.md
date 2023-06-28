@@ -5,9 +5,6 @@ Netcat
 ## Localizar Arquivos
 Locate
 
-Versão Linux
-
-
 ## Comando editor vi
 Tecla Insert -> inserir escrita
 Esc -> Sair
