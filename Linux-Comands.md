@@ -22,3 +22,6 @@ Ctrl+Alt+F5
 
 ## Manual
 man
+
+## Tcp dump
+tcpdump -i eth0 -w namefile.pcap
