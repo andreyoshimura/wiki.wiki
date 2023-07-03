@@ -23,8 +23,8 @@ Get-ADUser -Identity $samAccountName |
 Set-ADUser -ChangePasswordAtLogon:$true
 }`
 
-* Lista members de um grupo
-`Get-ADGroupMember -identity “NameGroup”`
+## Lista members de um grupo
+`Get-ADGroupMember -identity “NameGroup” | export-csv "c:\\GrupoName.csv" `
 
 * Desabilitar usuário no AD
 `Disable-ADAccount -Identity "AccountID"`
