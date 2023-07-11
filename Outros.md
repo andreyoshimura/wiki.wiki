@@ -8,3 +8,4 @@
 
 ![image](https://user-images.githubusercontent.com/48725940/235219621-62b0416c-0306-40de-a248-3aa15fd0847d.png)
 
+3. [Registro de domínio Dinâmico](https://spdyn.de/)
