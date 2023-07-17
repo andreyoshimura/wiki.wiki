@@ -1,7 +1,7 @@
 `Import-Module activedirectory
 Get-ADUser -Properties * -Filter * | ?{$_.LastLogonDate -lt (Get-Date).adddays(-90)}|%{$_.SamAccountName}`
 
-* Contas sem autenticar a mais de 90 dias
+## Contas sem autenticar a mais de 90 dias
 
 `Get-ADUser -Filter {Enabled -eq $true -and PasswordNeverExpires -eq $true}`
 
@@ -9,11 +9,11 @@ Get-ADUser -Properties * -Filter * | ?{$_.LastLogonDate -lt (Get-Date).adddays(-
 
 __Fonte:https://learn.microsoft.com/pt-br/training/modules/secure-windows-server-user-accounts/6-locate-problematic-accounts
 
-* Usuarios inativos a mais de 12 semanas
+## Usuarios inativos a mais de 12 semanas
 
 `dsquery user -inactive 12 -limit 0 >>C:\temp\userinativo.txt`
 
-* Forçar a troca de senha em massa
+## Forçar a troca de senha em massa
 
 `Import-Module ActiveDirectory
 
@@ -26,27 +26,27 @@ Set-ADUser -ChangePasswordAtLogon:$true
 ## Lista members de um grupo
 `Get-ADGroupMember -identity “NameGroup” | export-csv "c:\\GrupoName.csv" `
 
-* Desabilitar usuário no AD
+## Desabilitar usuário no AD
 `Disable-ADAccount -Identity "AccountID"`
 
-* Desabilitar usuarios em massa
+## Desabilitar usuarios em massa
 `Import-Module ActiveDirectory
 Import-Csv "C:\temp\desabilitar.csv" | ForEach-Object {$samAccountName =$_."samAccountName"
 Get-ADUser -Identity $samAccountName |
 Set-ADUser -Enable:$False
 }`
 
-* Usuarios inativos mais de 30 dias
+## Usuarios inativos mais de 30 dias
 
 `$LastLogonDate= (Get-Date).AddDays(-90)
 Get-ADuser -Properties LastLogonTimeStamp -Filter {LastLogonTimeStamp -lt $LastLogonDate -and enabled -eq $true }| Sort LastLogonTimeStamp| FT Name, @{N='lastlogontimestamp'; E={[DateTime]::FromFileTime($_.lastlogontimestamp)}} -AutoSize`
 
-* Enviar mensagem
+## Enviar mensagem
 
 `msg /server:maquina usuario * "Favor troca a sua senha urgentemente"   `
 https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/msg
 
-* Alterar data da expiração de senha
+## Alterar data da expiração de senha
 
 `@echo off
 Set /p username=Digite o nome:
@@ -77,6 +77,6 @@ if ($User -ne $null) {
 }
 `
 
-* Listar a data da expiração da senha
+## Listar a data da expiração da senha
 
 `Get-ADuser nomedousuario -Properties msDS-UserPasswordExpiryTimeComputed | select Name, {[datetime]::FromFileTime($_."msDS-UserPasswordExpiryTimeComputed")}`
