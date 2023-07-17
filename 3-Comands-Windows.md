@@ -1,21 +1,18 @@
-* Como descobrir quais GPOs estão sendo aplicadas a uma conta de usuário/computador
+## Como descobrir quais GPOs estão sendo aplicadas a uma conta de usuário/computador
 
 GPRESULT /R
 (Para informações resumidas)
 
  
-
 GPRESULT /V
 (Para informações detalhadas)
 
- 
 
 GPRESULT /H Report.html
 (Para exportar o relatório para um arquivo html)
 
 Obs: Para exibir as diretivas aplicadas a nível de computador basta executar o prompt de comando com privilégios administrativos (Botão direito “Executar como administrador”)
 
- 
 
 Cursos preparatórios para Certificações Microsoft
 
@@ -24,7 +21,6 @@ Conheça meus cursos preparatórios para Certificações Microsoft e esteja apto
 Clique AQUI e saiba mais.
 
  
-
 GPRESULT /S
 (Especifica o sistema remoto com o qual será estabelecida a conexão)
 
