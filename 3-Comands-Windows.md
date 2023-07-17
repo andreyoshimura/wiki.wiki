@@ -91,7 +91,3 @@ Outros Exemplos:
 
   GPRESULT /S sistema /U nome_usuário /P senha /SCOPE USER /V
 
-
-COMANDOS LINUX RED HAT
-Verificar a versão
-cat /etc/redhat-release  
