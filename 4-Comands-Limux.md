@@ -13,9 +13,9 @@ Esc -> Sair
 `:w` -> salvar
 
 ## Versao do sistema
-Version cat /etc/os-release
-lsb_release -a
-cat /etc/redhat-release
+`cat /etc/os-release`
+`lsb_release -a`
+`cat /etc/redhat-release`
 
 ## Erro durante o logon
 Ctrl+Alt+F5
