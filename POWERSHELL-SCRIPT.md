@@ -88,3 +88,8 @@ $User.pwdlastset = 0
 Set-ADUser -Instance $User
 $user.pwdlastset = -1
 Set-ADUser -instance $User`
+
+### Consultar a data da ultima troca da senha
+
+`$user = Get-ADUser Nome DoUsuario -Properties pwdlastset
+Get-Date($user.pwdlastset)`
