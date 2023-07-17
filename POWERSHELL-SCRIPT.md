@@ -80,3 +80,11 @@ if ($User -ne $null) {
 ## Listar a data da expiração da senha
 
 `Get-ADuser nomedousuario -Properties msDS-UserPasswordExpiryTimeComputed | select Name, {[datetime]::FromFileTime($_."msDS-UserPasswordExpiryTimeComputed")}`
+
+## Alterar a data da troca de senha
+
+`$User = Get-ADUser NomeDoUsuario -properties pwdlastset
+$User.pwdlastset = 0
+Set-ADUser -Instance $User
+$user.pwdlastset = -1
+Set-ADUser -instance $User`
