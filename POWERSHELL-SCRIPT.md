@@ -65,5 +65,5 @@ _Fonte:_http://itwayoflife.blogspot.com/2015/01/active-directory-alterando-data-
 `$user = Get-ADUser Nome DoUsuario -Properties pwdlastset
 Get-Date($user.pwdlastset)`
 
-`$user = Get-ADUser _mapbkp -Properties pwdlastset
+`$user = Get-ADUser USUARIO -Properties pwdlastset
 Get-Date($user.pwdlastset)`
