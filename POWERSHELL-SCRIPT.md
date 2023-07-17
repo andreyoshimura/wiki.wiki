@@ -62,5 +62,5 @@ _Fonte:_http://itwayoflife.blogspot.com/2015/01/active-directory-alterando-data-
 
 ### Consultar a data da ultima data da troca de senha
 
-`$user = Get-ADUser _mapbkp -Properties pwdlastset`
+`$user = Get-ADUser USUARIO -Properties pwdlastset`
 `Get-Date($user.pwdlastset)`
