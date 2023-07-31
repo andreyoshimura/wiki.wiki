@@ -7,6 +7,7 @@ https://learn.microsoft.com/pt-br/azure/active-directory/authentication/concept-
 https://jwt.ms/
 
 3. MFA Autenticação
+
 A Autenticação Multifator do Azure AD funciona exigindo dois ou mais dos seguintes métodos de autenticação:
 * Algo que você sabe, normalmente, uma senha.
 * Algo que você tem, como um dispositivo confiável que não seja facilmente duplicado, como um telefone ou uma chave de hardware.
