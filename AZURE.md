@@ -12,3 +12,5 @@ A Autenticação Multifator do Azure AD funciona exigindo dois ou mais dos segui
 * Algo que você sabe, normalmente, uma senha.
 * Algo que você tem, como um dispositivo confiável que não seja facilmente duplicado, como um telefone ou uma chave de hardware.
 * Algo que você é: uma biometria, como uma impressão digital ou uma verificação facial.
+
+_Fonte:https://learn.microsoft.com/pt-br/azure/active-directory/authentication/concept-mfa-howitworks_
