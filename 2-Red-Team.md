@@ -36,6 +36,7 @@ Open source intelligence (OSINT) is the act of gathering and analyzing publicly 
 
 ## 4. Tools
 * www.httrack.com (Website Clone)
+* https://www.whatsmydns.net/ (CheckDNS Propagação)
 
 https://cyberseguranca.com.br/blog/como-reportar-sites-maliciosos
 
