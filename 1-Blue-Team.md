@@ -51,9 +51,10 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 * https://urlscan.io/search/#* [Like Shodan]
 * [Pestudio](https://www.winitor.com/) - Malware Analysis Tools
 * https://www.base64decode.org/
-* [Others](https://www.varonis.com/blog/malware-analysis-tools)
+* https://www.iplocation.net/ip-lookup - [IPLocation tool]
+* https://www.varonis.com/blog/malware-analysis-tools - [Others]
+* https://qualempresameligou.com.br - [Call Spam]
 
-* [Call Spam]https://qualempresameligou.com.br/
 
 ## 5.Free tools
 https://support.kaspersky.com/utility
