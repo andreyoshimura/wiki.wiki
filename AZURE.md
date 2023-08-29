@@ -14,5 +14,6 @@ A Autenticação Multifator do Azure AD funciona exigindo dois ou mais dos segui
 * Algo que você é: uma biometria, como uma impressão digital ou uma verificação facial.
 
 _Fonte:https://learn.microsoft.com/pt-br/azure/active-directory/authentication/concept-mfa-howitworks_
-Material adicional (Criar politica de acesso condicional): https://learn.microsoft.com/pt-br/azure/active-directory/conditional-access/concept-conditional-access-policies
+
+_Material adicional (Criar politica de acesso condicional): https://learn.microsoft.com/pt-br/azure/active-directory/conditional-access/concept-conditional-access-policies_
 
