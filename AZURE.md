@@ -17,3 +17,6 @@ _Fonte:https://learn.microsoft.com/pt-br/azure/active-directory/authentication/c
 
 _Material adicional (Criar politica de acesso condicional): https://learn.microsoft.com/pt-br/azure/active-directory/conditional-access/concept-conditional-access-policies_
 
+4. Script de extração de politicas de Conditional Access
+
+https://github.com/nicolonsky/ConditionalAccessDocumentation
