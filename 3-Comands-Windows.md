@@ -92,3 +92,4 @@ Outros Exemplos:
   GPRESULT /S sistema /U nome_usuário /P senha /SCOPE USER /V
 
 * TaskManager [taskmgr]
+* Privilege Elevation [runas /user:nomeusuario@dominio[.]com[.]br cmd]
