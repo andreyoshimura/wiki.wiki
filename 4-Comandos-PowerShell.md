@@ -63,5 +63,5 @@ _Fonte:_http://itwayoflife.blogspot.com/2015/01/active-directory-alterando-data-
 
 ### Consultar a data da ultima data da troca de senha
 
-`Get-ADUser USUARIO  -Properties * | select-object Name, @{Name='pwdLastSet';Expression={[DateTime]::FromFileTime($_.LastLogon)}}`
+`Get-ADUser USUARIO  -Properties * | select-object Name, @{Name='pwdLastSet';Expression={[DateTime]::FromFileTime($_.pwdLastSet)}}`
 
