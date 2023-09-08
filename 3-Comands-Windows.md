@@ -93,3 +93,4 @@ Outros Exemplos:
 
 * TaskManager [taskmgr]
 * Privilege Elevation [runas /user:nomeusuario@dominio[.]com[.]br cmd]
+* Active Directory [dsa.msc]
