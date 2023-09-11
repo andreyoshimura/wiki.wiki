@@ -53,11 +53,20 @@ https://learn.microsoft.com/en-us/windows-server/administration/windows-commands
 
 ## Alterar a data da troca de senha
 
+Carregar o atributo pwdLastSet em uma variável
+
 `$User = Get-ADUser NomeDoUsuario -properties pwdlastset`
+
+Definir o valor 0 (zero) 
+
 `$User.pwdlastset = 0`
 `Set-ADUser -Instance $User`
+
+Definir o valor para -1
+
 `$user.pwdlastset = -1`
 `Set-ADUser -instance $User`
+
 
 _Fonte:_http://itwayoflife.blogspot.com/2015/01/active-directory-alterando-data-de.html_
 
