@@ -95,4 +95,4 @@ Outros Exemplos:
 * Privilege Elevation [runas /user:nomeusuario@dominio[.]com[.]br cmd]
 * Active Directory [dsa.msc]
 * Painel de Controle [control panel]
-* Salvar o resultado CMD em .txt [netstat -na > neststat.txt
+* Salvar o resultado CMD em .txt [netstat -na > neststat.txt]
