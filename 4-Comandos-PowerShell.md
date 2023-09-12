@@ -51,6 +51,19 @@ https://learn.microsoft.com/en-us/windows-server/administration/windows-commands
 
 `Get-ADuser nomedousuario -Properties msDS-UserPasswordExpiryTimeComputed | select Name, {[datetime]::FromFileTime($_."msDS-UserPasswordExpiryTimeComputed")}`
 
+## Lista de contas sem expiração de senha
+
+* Import the AD module to the session
+
+`Import-Module ActiveDirectory`
+
+* Search for the users and export report
+
+`get-aduser -filter * -properties Name, PasswordNeverExpires | where {
+$_.passwordNeverExpires -eq "true" } |  Select-Object DistinguishedName,Name,Enabled |
+Export-csv c:\temp\pw_never_expires.csv -NoTypeInformation`
+
+
 ## Alterar a data da troca de senha
 
 * Carregar o atributo pwdLastSet em uma variável
