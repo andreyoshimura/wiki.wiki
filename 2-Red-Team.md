@@ -45,3 +45,4 @@ https://cyberseguranca.com.br/blog/como-reportar-sites-maliciosos
 
 ## Sites Test Vul
 http://testphp.vulnweb.com/
+https://owasp.org/www-project-vulnerable-web-applications-directory/
