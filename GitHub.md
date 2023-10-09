@@ -7,4 +7,4 @@ Copia dos arquivos
 Adiconar git
 
 * git commit
-Patch de modificações desde do commit anterior
+Patch de modificações desde do commit anterior, criar o hash das modificações
