@@ -1,6 +1,6 @@
-# SOAPUI
+## 1. SOAPUI
 
-## Realizar chamadas via SoapUI ver 5.4.0
+### Realizar chamadas via SoapUI ver 5.4.0
 
 1. Inserir o nome do projeto e endereço
 
@@ -11,3 +11,19 @@
 ![image](https://user-images.githubusercontent.com/48725940/235219621-62b0416c-0306-40de-a248-3aa15fd0847d.png)
 
 3. [Registro de domínio Dinâmico](https://spdyn.de/)
+
+
+## 2. GitHub
+
+### Comandos básicos
+
+* git clone
+Copia dos arquivos
+
+* git add
+Adiconar git
+
+* git commit
+Patch de modificações desde do commit anterior, criar o hash das modificações
+
+fonte:https://git-scm.com/book/en/v2
