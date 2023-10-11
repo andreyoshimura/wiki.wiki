@@ -25,3 +25,6 @@ man
 
 ## Tcp dump
 tcpdump -i eth0 -w namefile.pcap
+
+## Lista serviços
+`service --status-all`
