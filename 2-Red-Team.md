@@ -38,6 +38,7 @@ Open source intelligence (OSINT) is the act of gathering and analyzing publicly 
 * www.httrack.com (Website Clone)
 * https://www.whatsmydns.net/ (CheckDNS Propagação)
 * Install msfconsole on Linux https://docs.rapid7.com/metasploit/installing-the-metasploit-framework/
+`curl https://raw.githubusercontent.com/rapid7/metasploit-omnibus/master/config/templates/metasploit-framework-wrappers/msfupdate.erb > msfinstall && chmod 755 msfinstall && ./msfinstall`
 
 https://cyberseguranca.com.br/blog/como-reportar-sites-maliciosos
 
