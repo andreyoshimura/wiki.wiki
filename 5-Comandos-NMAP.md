@@ -7,3 +7,5 @@
 ## Teste rápido de portas abertas com nmap
 nmap -T5 
 
+## Localizar scripts SMB
+locate .nse|grep smb
