@@ -43,6 +43,9 @@ https://cyberseguranca.com.br/blog/como-reportar-sites-maliciosos
 ## 4. Password Generate
 * https://www.4devs.com.br/
 
+## Study
+https://tryhackme.com/
+
 ## Sites Test Vul
 http://testphp.vulnweb.com/
 https://owasp.org/www-project-vulnerable-web-applications-directory/
