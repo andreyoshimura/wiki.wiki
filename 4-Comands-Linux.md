@@ -28,3 +28,7 @@ tcpdump -i eth0 -w namefile.pcap
 
 ## Lista serviços
 `service --status-all`
+
+## Install Pip
+
+'sudo apt install python3-pip'
