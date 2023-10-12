@@ -52,3 +52,7 @@ https://tryhackme.com/
 ## Sites Test Vul
 http://testphp.vulnweb.com/
 https://owasp.org/www-project-vulnerable-web-applications-directory/
+
+## Outros
+
+https://vuldb.com/
