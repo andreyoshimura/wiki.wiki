@@ -31,4 +31,4 @@ tcpdump -i eth0 -w namefile.pcap
 
 ## Install Pip
 
-'sudo apt install python3-pip'
+`sudo apt install python3-pip`
