@@ -37,3 +37,10 @@ fonte:https://git-scm.com/book/en/v2
 `sudo apt-get install speedtest`
 
 
+4. ## Remover SPN
+
+setspn.exe -D “Entrada SPN, que precisa ser removida” “Conta de serviço ou nome do servidor”
+
+setspn.exe -D “MSSQLSvc/KRISHNA03. SKGLAB.LOCAL:1433 ” “SKGLAB\SQLSvc-SQL2012”
+
+Fonte:https://sudeeptaganguly.wordpress.com/2015/08/03/removing-a-spn-ent
