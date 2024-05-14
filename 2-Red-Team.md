@@ -7,6 +7,7 @@
 ## 2. OSINT
 Open source intelligence (OSINT) is the act of gathering and analyzing publicly available data for intelligence purposes
 
+*https://app.netlas.io/
 * https://osintframework.com/
 * https://urlscan.io/
 * https://www.shodan.io/
