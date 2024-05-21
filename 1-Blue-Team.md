@@ -15,6 +15,7 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 * https://report.netcraft.com/report
 * https://urlhaus.abuse.ch/browse/
 * https://abuse.ch/
+* https://rs.semfraude.online/
 * https://abuse.cloudflare.com/phishing [Cloudflare]
 * https://www.scamadviser.com/
 * [Report Brazil](https://www.cert.br/docs/whitepapers/notificacoes/#4.4)
