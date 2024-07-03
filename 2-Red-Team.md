@@ -17,6 +17,7 @@ Open source intelligence (OSINT) is the act of gathering and analyzing publicly 
 * https://www.exploit-db.com/google-hacking-database/
 * https://web-check.xyz
 * [Dork Scan] https://github.com/andreyoshimura/dork-scanner
+* https://srwatson.co/
 
 ## 3. Scan
 * https://sitecheck.sucuri.net/
