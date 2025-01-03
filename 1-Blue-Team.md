@@ -62,6 +62,8 @@ Sandboxing is a cybersecurity practice where you run code, observe and analyze a
 https://support.kaspersky.com/utility
 https://comunidadecloudhero.com.br/minha-conta-do-ad-esta-bloqueando-toda-hora/
 https://www.nomoreransom.org/en/index.html [RANSOMWARE DECRIPT] <br>
+https://noransom.kaspersky.com/
+
 ## SIEM
 Qradar Community V 7.3.3 [Download ](https://iwm.dhe.ibm.com/sdfdl/1v2/regs2/qrce/Xa.2/Xb.BjmKLEMux3CLRewS6hFtl_GR6Q16oNGmcrDnwbbxIZg/Xc.QRadarCE733GA_v1_0.ova/Xd) OVA
 
