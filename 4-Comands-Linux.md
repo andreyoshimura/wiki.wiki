@@ -37,3 +37,6 @@ tcpdump -i eth0 -w namefile.pcap
 
 `/etc/passwd`
 `/etc/group`
+
+## Alterar senha
+`passwd`
