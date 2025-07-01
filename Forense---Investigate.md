@@ -1,6 +1,7 @@
-Software analys
+1-Software analys
+* Autopys
 * Malware Analys
 * Pestudio winitor.com
 
-Hash comand
+2-Hash comand
 * certutil -hasfile 'patchFile'
